@@ -16,22 +16,6 @@
     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5VbllyTUZEbTdKNnhlWTNCUU5QY1c1cVp6a29qem8tOExCZ0FLR29nOEVpb09XQ0dHQ0haRkFka05UOGVHQUc3cDgtVzgwVmdLbXFuVGprSWFDSDhZMDQyOFlHTUVxYUV4YVZ6MllxcWhxUldURHc?oc=5"
   },
   {
-    "date": "20 DEC 2026",
-    "chip": "Modernization",
-    "title": "National Workshop on Accelerating Digital Transformation in Timor-Leste",
-    "src": "Welcome to the United Nations",
-    "tag": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9lMm52SDBobzhlTDFSamplNzJxUTBmdFhuUjhIcGlEdTBFbl9CYW9RcC16cFhQYzh0Tjl1emJGNjBJamthU2NVTnMxeWt5ek0?oc=5"
-  },
-  {
-    "date": "19 DEC 2026",
-    "chip": "Release",
-    "title": "Perplexity Launches AI Coding Agent for Mac [Video]",
-    "src": "iClarified",
-    "tag": "Google News",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcVA0MWhJQXM5ejJqV1lqSFgtTkJ2b3JfRXZVWmhkU3pjdDhET25nX0RyZVF6UzduODJ5dFl2eWtnSUJsbEx3VFlldkV6TUVPOXF0dWFVMC1JXzJmZ19feGRpWmZ1UEVFekNhcFhDZktpLThWNjEzNGZHbzluSzNZUnN6T0M2bEp3Y1Jz?oc=5"
-  },
-  {
     "date": "19 DEC 2026",
     "chip": "Industry",
     "title": "Tyler Cowen: The ‘Big AI Policy Mistake’ Is Closer Than Ever",
@@ -46,5 +30,21 @@
     "src": "Salesforce",
     "tag": "Google News",
     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kMng4ZWpBUDROVXlPTTlnRkt5LWtINGtxYnlXQ0ozb2g5TDVmS2VDRmxyS1Q4M1hHemE4X0szTUZXY0FrQzdKZXVMSEVxNjJ3OHlkRndUdXFPR3ctelJnVUdEbmFxZUhrT1pFRU9zajl6aVBIUHV6U3puQmd4SHM?oc=5"
+  },
+  {
+    "date": "19 DEC 2026",
+    "chip": "Regulation",
+    "title": "We’re Finally Seeing a Desire for National AI Regulation",
+    "src": "WSJ",
+    "tag": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1TdGVFY2l3Yml4MHU1d1VmMlN0UXZKX0Y1R2xxQWZuMXpCaDBiUTB4SzdHWmRyWU5LdEJOU3hoRlp3WjNSQWRsLVlhUEFXckhPblRRNWVqY1NkQXA3YlpDTUFjY21qaXlVdzVrYUhHUmJGRTNBa2Nz?oc=5"
+  },
+  {
+    "date": "19 DEC 2026",
+    "chip": "Modernization",
+    "title": "National Workshop on Accelerating Digital Transformation in Timor-Leste",
+    "src": "Welcome to the United Nations",
+    "tag": "Google News",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1FMUxvU3d2dGlSa053M2NXcXRzS201R3J1WV9pcU5OczRsMFBVOHkxUXlkVWdJQ21XMlVIWjhZbldPRmI2WXBmZWcwZ0hCeHc?oc=5"
   }
 ]
